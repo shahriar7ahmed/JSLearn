@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced DOM Manipulation & Event Handling</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+    <header>
+        <h1>⚡ Advanced DOM & Event Listener Demo</h1>
+    </header>
+
+    <main class="container">
+        <section id="dynamic">
+            <h2>1️⃣ Dynamic Element Creation</h2>
+            <button id="createBox">Create Box</button>
+            <div id="boxContainer" class="box-area"></div>
+        </section>
+
+        <section id="delegation">
+            <h2>2️⃣ Event Delegation Example</h2>
+            <ul id="menu">
+                <li data-page="home">Home</li>
+                <li data-page="about">About</li>
+                <li data-page="contact">Contact</li>
+            </ul>
+        </section>
+
+        <section id="custom-event">
+            <h2>3️⃣ Custom Event Example</h2>
+            <button id="loginBtn">Trigger Login Event</button>
+            <p id="loginMessage"></p>
+        </section>
+
+        <section id="debounce-throttle">
+            <h2>4️⃣ Debounce & Throttle Demo</h2>
+            <p>Resize or scroll this page and check the console logs.</p>
+        </section>
+
+        <section id="observer">
+            <h2>5️⃣ MutationObserver Example</h2>
+            <button id="addItem">Add List Item</button>
+            <ul id="observeList"></ul>
+        </section>
+
+        <section id="themes">
+            <h2>6️⃣ Class & Attribute Manipulation</h2>
+            <button id="toggleTheme">Toggle Dark Mode</button>
+            <button id="copyTheme">Copy Current Theme</button>
+        </section>
+
+        <section id="traversal">
+            <h2>7️⃣ DOM Traversal Example</h2>
+            <div class="card">
+                <h3>Parent Element</h3>
+                <div class="child">Child Element</div>
+            </div>
+        </section>
+
+        <section id="form-events">
+            <h2>8️⃣ Form Events</h2>
+            <form id="feedbackForm">
+                <input type="text" id="name" placeholder="Enter your name" required>
+                <textarea id="feedback" placeholder="Your feedback"></textarea>
+                <button type="submit">Submit Feedback</button>
+            </form>
+            <p id="formMsg"></p>
+        </section>
+
+        <section id="keyboard-events">
+            <h2>9️⃣ Keyboard Events</h2>
+            <input type="text" id="keyInput" placeholder="Type something..." />
+        </section>
+
+        <section id="intersection-observer">
+            <h2>🔟 Intersection Observer (Scroll Trigger)</h2>
+            <div id="scrollTarget" class="observer-box">Scroll down to trigger me!</div>
+        </section>
+
+        <section id="localstorage">
+            <h2>1️⃣1️⃣ LocalStorage Example</h2>
+            <button id="saveData">Save Data</button>
+            <button id="loadData">Load Data</button>
+            <p id="storageMsg"></p>
+        </section>
+
+        <section id="async-events">
+            <h2>1️⃣2️⃣ Async Event Simulation</h2>
+            <button id="loadUsers">Load Users (Async)</button>
+            <ul id="userList"></ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>💡 Developed to demonstrate advanced DOM methodologies</p>
+    </footer>
+
+    <script src="script2.js"></script>
+</body>
+</html>
